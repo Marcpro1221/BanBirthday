@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1677d2" />
+    <title>Ban's Birthday Feed</title>
+    <link
+      rel="icon"
+      type="image/jpeg"
+      href="asset/Screenshot_2026-07-08-19-22-54-438_com.miui.gallery%5B1%5D.jpg"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="asset/Screenshot_2026-07-08-19-22-54-438_com.miui.gallery%5B1%5D.jpg"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="celebration-layer" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#main" aria-label="Ban birthday home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span class="brand-copy">
+          <span class="brand-name">Ban</span>
+          <span class="brand-subtitle">Birthday feed</span>
+        </span>
+      </a>
+
+      <div class="top-actions" aria-label="Page actions">
+        <button class="icon-btn js-open-album" type="button" aria-label="Open Ban's album" title="Album">
+          ▦
+        </button>
+        <button class="icon-btn js-celebrate" type="button" aria-label="Celebrate Ban" title="Celebrate">
+          ✦
+        </button>
+      </div>
+    </header>
+
+    <main id="main" class="app-shell">
+      <section class="feed-column" aria-label="Ban's birthday feed">
+        <div class="story-strip" id="storyStrip" aria-label="Birthday stories"></div>
+
+        <article class="post-card" aria-label="Birthday post for Ban">
+          <header class="post-header">
+            <button class="profile-button js-open-album" type="button" data-index="0" aria-label="Open Ban profile album">
+              <span class="profile-avatar">
+                <img
+                  src="asset/Screenshot_2026-07-08-19-22-54-438_com.miui.gallery%5B1%5D.jpg"
+                  alt="Ban profile photo"
+                />
+              </span>
+              <span class="profile-copy">
+                <span class="profile-name">Ban</span>
+                <span class="profile-meta">@ban.the.cat · Birthday celebration</span>
+              </span>
+            </button>
+            <button class="icon-btn soft" type="button" aria-label="More options" title="More options">•••</button>
+          </header>
+
+          <div class="media-shell" aria-label="Ban birthday photo viewer">
+            <button class="media-nav previous" type="button" aria-label="Previous photo">‹</button>
+            <div class="post-media" id="postMedia">
+              <img
+                id="mainPostImage"
+                src="asset/Screenshot_2026-07-08-19-22-54-438_com.miui.gallery%5B1%5D.jpg"
+                alt="Ban sitting on a balcony chair"
+                draggable="false"
+              />
+            </div>
+            <button class="media-nav next" type="button" aria-label="Next photo">›</button>
+          </div>
+
+          <div class="carousel-dots" id="carouselDots" aria-label="Photo selector"></div>
+
+          <div class="post-actions">
+            <div class="action-group">
+              <button class="icon-btn action like-button" type="button" aria-label="Like Ban's photo" title="Like">
+                ♡
+              </button>
+              <button class="icon-btn action focus-comment" type="button" aria-label="Comment on Ban's photo" title="Comment">
+                ◌
+              </button>
+              <button class="icon-btn action js-celebrate" type="button" aria-label="Send birthday sparkle" title="Celebrate">
+                ✦
+              </button>
+            </div>
+            <button class="icon-btn action save-button" type="button" aria-label="Save Ban's birthday post" title="Save">
+              ☆
+            </button>
+          </div>
+
+          <section class="post-copy" aria-label="Birthday caption">
+            <p class="like-count"><strong id="likeCount">1,284</strong> birthday likes</p>
+            <p class="caption">
+              <strong>ban.the.cat</strong>
+              Happy birthday, Ban. Soft paws, blue skies, warm naps, and every favorite treat today.
+            </p>
+            <button class="comment-count" type="button" aria-controls="wishInput">
+              View <span id="commentCount">4</span> birthday wishes
+            </button>
+          </section>
+
+          <section class="wish-list" id="wishList" aria-label="Birthday wishes">
+            <p><strong>mama</strong> Stay fluffy and spoiled today, Ban.</p>
+            <p><strong>bestie</strong> The balcony birthday portrait is everything.</p>
+            <p><strong>family</strong> More treats for the birthday cat.</p>
+            <p><strong>Marc</strong> Wishing you happy Birthday Baby Ban!</p>
+          </section>
+
+          <form class="wish-form" id="wishForm">
+            <label class="sr-only" for="wishInput">Birthday wish for Ban</label>
+            <input
+              id="wishInput"
+              name="wish"
+              type="text"
+              maxlength="120"
+              autocomplete="off"
+              placeholder="Add a birthday wish for Ban..."
+            />
+            <button type="submit">Post</button>
+          </form>
+        </article>
+      </section>
+
+      <aside class="side-rail" aria-label="Ban birthday details">
+        <section class="profile-panel">
+          <button class="big-profile js-open-album" type="button" data-index="0" aria-label="Open Ban's birthday album">
+            <span class="big-avatar">
+              <img
+                src="asset/Screenshot_2026-07-08-19-22-54-438_com.miui.gallery%5B1%5D.jpg"
+                alt="Ban profile portrait"
+              />
+            </span>
+            <span class="big-profile-copy">
+              <span class="big-name">Ban</span>
+              <span class="big-meta">Birthday cat · photo album ready</span>
+            </span>
+          </button>
+          <div class="stats-row" aria-label="Birthday profile stats">
+            <span><strong>9</strong> photos</span>
+            <span><strong>1.2k</strong> likes</span>
+            <span><strong>100%</strong> fluffy</span>
+          </div>
+        </section>
+
+        <section class="album-preview" aria-label="Ban album preview">
+          <div class="section-heading">
+            <h2>Birthday Album</h2>
+            <button class="text-button js-open-album" type="button" data-index="0">Open</button>
+          </div>
+          <div class="mini-grid" id="miniGrid"></div>
+        </section>
+
+        <section class="birthday-note" aria-label="Birthday note">
+          <h2>For Ban</h2>
+          <p>
+            A blue birthday feed for the softest white cat, made for warm memories, quick reactions,
+            and a full album of favorite moments.
+          </p>
+        </section>
+      </aside>
+    </main>
+
+    <div class="album-modal" id="albumModal" role="dialog" aria-modal="true" aria-labelledby="albumTitle" aria-hidden="true">
+      <div class="modal-backdrop" data-close-album></div>
+      <section class="album-panel">
+        <header class="album-header">
+          <div>
+            <p class="eyebrow">Ban's birthday</p>
+            <h2 id="albumTitle">Photo Album</h2>
+          </div>
+          <button class="icon-btn" type="button" data-close-album aria-label="Close album" title="Close">×</button>
+        </header>
+
+        <div class="album-body">
+          <figure class="album-feature">
+            <img id="albumFeatureImage" src="" alt="" />
+            <figcaption id="albumFeatureCaption"></figcaption>
+          </figure>
+          <div class="album-grid" id="albumGrid" aria-label="Ban album photos"></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="story-modal" id="storyModal" role="dialog" aria-modal="true" aria-labelledby="storyViewerName" aria-hidden="true">
+      <div class="story-backdrop" data-close-story></div>
+      <section class="story-panel">
+        <div class="story-progress" id="storyProgress" aria-label="Story progress"></div>
+        <header class="story-header">
+          <span class="story-header-avatar">
+            <img
+              src="asset/Screenshot_2026-07-08-19-22-54-438_com.miui.gallery%5B1%5D.jpg"
+              alt="Ban profile photo"
+            />
+          </span>
+          <div class="story-header-copy">
+            <h2 id="storyViewerName">Ban</h2>
+            <p id="storyViewerMeta">Birthday story</p>
+          </div>
+          <button class="story-close" type="button" data-close-story aria-label="Close story">×</button>
+        </header>
+
+        <div class="story-frame" id="storyFrame">
+          <button class="story-zone story-zone-prev" type="button" aria-label="Previous story"></button>
+          <img id="storyImage" src="" alt="" draggable="false" />
+          <button class="story-zone story-zone-next" type="button" aria-label="Next story"></button>
+        </div>
+
+        <footer class="story-caption">
+          <p class="story-title" id="storyTitle"></p>
+          <p id="storyCaption"></p>
+        </footer>
+      </section>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
